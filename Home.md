@@ -1,4 +1,4 @@
-VanishNoPacket
+# VanishNoPacket
 
 A Bukkit plugin using Spout
 
