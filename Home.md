@@ -1,4 +1,3 @@
-
 ## VanishNoPacket
 
 A Bukkit plugin using Spout
@@ -9,9 +8,13 @@ Hide from players!
     /vanish
 This command will toggle your visibility on the server
 
-## Configuration
+## Installation
 
-There is no configuration file to fill out, just give users permissions as necessary!
+0. Install Spout.
+1. Put vanish.jar inside your plugins directory.
+2. Give permissions to users.
+3. Start server and go! There is no configuration necessary (or possible).
+
 
 ## Permissions
 
